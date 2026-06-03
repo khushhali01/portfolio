@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, MapPin, Sparkles, Send, FolderGit2, FileDown } from 'lucide-react';
+import { ArrowUpRight, MapPin, Sparkles, Send, FolderGit2 } from 'lucide-react';
 import devIllustration from '../assets/dev_illustration.png';
 
 // Roles typing animation list
@@ -134,15 +134,6 @@ export default function Hero() {
               <FolderGit2 className="h-4 w-4" />
               View Projects
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
-
-            <a
-              href="/resume.pdf"
-              download="Khushhali_Pouranik_Resume.pdf"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold border border-indigo-200 hover:bg-indigo-100 transition-all duration-300 hover:-translate-y-0.5"
-            >
-              <FileDown className="h-4 w-4" />
-              Download Resume
             </a>
 
             <a
